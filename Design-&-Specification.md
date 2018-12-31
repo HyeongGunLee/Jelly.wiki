@@ -8,8 +8,6 @@
 
 ### Web Application
 
-![](.gitbook/assets/screen-shot-2018-11-09-at-8.14.30-pm.png)
-
 Two programs running concurrently
 
 * The code which lives in the browser and responds to user input
@@ -45,15 +43,12 @@ Trends in Web Application Architecture
 
   Sample UI design for a personal portfolio website. 
 
-![](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LQgemzPMksHZCS3xHTz%2F-LQsZnONPI0QO2hdR0j6%2F-LQsZqVc1SCdLUt0b_OJ%2Fimage.png?alt=media&token=0a1ca9b0-9d2c-4552-8cda-4a39d972d044)
 
 * [Jacob Heflin](https://jacobheflin.com/) builtin with Wordpress plugins, php, Bootstrap, jQuery.
 
-![](.gitbook/assets/image%20%281%29.png)
 
 * [Jim Ramsden](https://jimramsden.com/) -  Google Font API, jQuery, Modernizr
 
-![](.gitbook/assets/image%20%282%29.png)
 
 * [Walter Cruz](http://waltercruz.strikingly.com/) - React, Nginx, Webpack, jQuery
 
