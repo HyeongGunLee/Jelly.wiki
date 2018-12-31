@@ -1,12 +1,8 @@
----
-description: This page shows Jelly project's design and specification
----
-
 # Design & Specification
 
 ## Description
 
-  This page will explain about Jelly project's design and specification. Project design indicate basic architecture of personal website with some contents and components. The specification will include details of the design and list skills to build the website. Furthermore, the spec page should explain how to implement this website.
+  This page will explain about Jelly project's design and specification. Project design indicates the basic architecture of a personal website with some contents and components. The specification will include details of the design and list skills to build the website. Furthermore, the spec page should explain how to implement this website.
 
 ## Back Ground
 
@@ -23,10 +19,10 @@ Trends in Web Application Architecture
 
 * Creation of **service-oriented architecture**.
 * It has its own HTTP API.
-* One of the code can make a request to another part of the code-which may be running on a different server.
+* One of the code can make a request to another part of the code which may be running on a different server.
 * Another trend is a **single-page application**.
   * Uses AJAX or WebSockets for performing asynchronous or synchronous requests to the web server without having to load the page.
-* Many web applications are built around objects. The objects are stored in tables via an SQL databases.
+* Many web applications are built around objects. The objects are stored in tables via SQL databases.
 
 ### Architecture
 
@@ -36,7 +32,7 @@ Trends in Web Application Architecture
 ### Web Application Best Practices
 
 * Solve problems consistently and uniformly, as simple as possible
-* Includes latest standards include A/B testing and anlytics
+* Includes latest standards include A/B testing and analytics
 * Fast response times
 * Security standards
 * Heals itself
@@ -47,9 +43,9 @@ Trends in Web Application Architecture
 
 ## UI Design
 
-  Sample UI design for personal portfolio website. 
+  Sample UI design for a personal portfolio website. 
 
-![](.gitbook/assets/image.png)
+![](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LQgemzPMksHZCS3xHTz%2F-LQsZnONPI0QO2hdR0j6%2F-LQsZqVc1SCdLUt0b_OJ%2Fimage.png?alt=media&token=0a1ca9b0-9d2c-4552-8cda-4a39d972d044)
 
 * [Jacob Heflin](https://jacobheflin.com/) builtin with Wordpress plugins, php, Bootstrap, jQuery.
 
