@@ -8,12 +8,11 @@
 
   This project will be finished within 20 days including project planning, designing, implementation and deployment. It will be built from Dec 30th to Jan 17th.
 
-* Dec 30th      - Project Planning, Best Practices\(Research\)
-* Jan 1st         - Project Designing, Specification, SRS
-* Jan 2-12th   - Prototyping, Implementation
-* Jan 13-16th - Testing, Deploy
-* Jan 17th       - Retrospective
-
+* Project Planning, Best Practices\(Research\)
+* Project Designing, Specification, SRS
+* Prototyping, Implementation
+* Testing, Deploy
+* Retrospective
 
 
 ## Best Practices
