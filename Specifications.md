@@ -1,17 +1,17 @@
-Description
-What is SRS?
+#Description
+##What is SRS?
   A SRS is a description of of software system to be developed. It lays out functional and non-functional requirements, and may include a set of use cases that describe user interactions that the software must provide.
 
-Why SRS?
+##Why SRS?
   In order to fully understand one's project, it is very important that they come up with a SRS listing out their requirements, how are they going to meet it and how will they complete the project. It helps the team to save upon their time as they are able to comprehend how are going to go about this project. Doing this enables the team to find out about the limitations and risks early on.
 
-Project Plan: Jelly (TBD)
-1. Introduction  
+# Project Plan: Jelly (TBD)
+##1. Introduction  
   The purpose of this document is to build an online website for personal. The goal of the personal website is to introduce someone's career experiences, skills, extracurricular activities and their talks related to its field effectively. There are 4 main components in this web site includes About Me, Portfolio, Blogging(talks), Resume(contact me). The website will be built with vue.js, django, and AWS services like EC2, RDS, Beanstalk, S3.. etc with docker, jenkins, terraform or serverless (infra as code). The detail of this service will be elaborated in the below sections. 
 
-2. Overall Description
-2.1 Product Perspective
-home page: It includes personal photo, introduction to skills and experiences, SNS(Instagram) pictures, along with links to portfolio, talks, and resume
+##2. Overall Description
+###2.1 Product Perspective
+homepage: It includes personal photo, introduction to skills and experiences, SNS(Instagram) pictures, along with links to portfolio, talks, and resume
 
 portfolio: It includes a quick snapshot of one's work portfolio(images). The projects should be able to categorized and each project has its own page for detailed description along with introduction, role, date, url and images
 
@@ -21,7 +21,7 @@ resume: It includes owner's resume with own design. A client can see and downloa
 
 contact me: It includes link to LinkedIn, Github, Facebook .. etc(optional)
 
-2.2 Functionality
+###2.2 Functionality
   The clients and admin should have following functionalities:
 
 Client
@@ -126,7 +126,7 @@ Jan 17th, 2019
 
 References 
 
-​https://techwhirl.com/writing-software-requirements-specifications/​
+https://techwhirl.com/writing-software-requirements-specifications/​
 
 ​https://www.bmc.com/blogs/software-requirements-specification-how-to-write-srs-with-examples/​
 
