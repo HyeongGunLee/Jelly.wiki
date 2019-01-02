@@ -1,9 +1,9 @@
 # Description
 ## What is SRS?
-    A SRS is a description of software system to be developed. It lays out functional and non-functional requirements and may include a set of use cases that describe user interactions that the software must provide.
+  A SRS is a description of software system to be developed. It lays out functional and non-functional requirements and may include a set of use cases that describe user interactions that the software must provide.
 
 ## Why SRS?
-    In order to fully understand one's project, it is very important that they come up with a SRS listing out their requirements, how are they going to meet it and how will they complete the project. It helps the team to save upon their time as they are able to comprehend how are going to go about this project. Doing this enables the team to find out about the limitations and risks early on.
+  In order to fully understand one's project, it is very important that they come up with a SRS listing out their requirements, how are they going to meet it and how will they complete the project. It helps the team to save upon their time as they are able to comprehend how are going to go about this project. Doing this enables the team to find out about the limitations and risks early on.
 
 # Project Plan: Jelly (TBD)
 ## 1. Introduction  
@@ -37,14 +37,13 @@
 #### Admin
 
 * Talks 
+    * should be able to create, update, and delete articles.
 
-** should be able to create, update, and delete articles.
+    * should be able to create, update, and delete categories.
 
-** should be able to create, update, and delete categories.
+    * each article can have a date and multiple categories.
 
-** each article can have a date and multiple categories.
-
-** each article may be built with markdown format(TBD)
+    * each article may be built with markdown format(TBD)
 
 ### 2.3 Platform
 * Client/Server System: Vue.js as Front-end, Django as Back-end
@@ -73,56 +72,17 @@
 
 * Software Quality Attributes
 
-* Availability
+    * Availability
 
-** Correctness
+    * Correctness
 
-** Maintainability
+    * Maintainability
 
-** Usability
+    * Usability
 
 ## 6. Scheduling and Estimates (TBD)
-Milestone
 
-Description
 
-Release Date
-
-M1
-
-SRS, View Design
-
-Jan 2, 2019
-
-M2
-
-Front-end Development
-
-Jan 12th, 2019
-
-M3
-
-Back-end Development
-
-Jan 12th, 2019
-
-M4
-
-Integrating Front and Backend
-
-Jan 14th, 2019
-
-M5
-
-Testing and Deploy Prep
-
-Jan 16th, 2019
-
-M6
-
-Final Release & Retrospective
-
-Jan 17th, 2019
 
 **_References_** 
 
