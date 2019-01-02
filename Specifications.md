@@ -80,12 +80,3 @@
 
     * Usability
 
-**_References_** 
-
-https://techwhirl.com/writing-software-requirements-specifications/
-
-https://www.bmc.com/blogs/software-requirements-specification-how-to-write-srs-with-examples/
-
-https://www.geeksforgeeks.org/how-to-write-a-good-srs-for-your-project/
-
-https://krazytech.com/projects/sample-software-requirements-specificationsrs-report-airline-database
