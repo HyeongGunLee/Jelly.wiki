@@ -80,10 +80,6 @@
 
     * Usability
 
-## 6. Scheduling and Estimates (TBD)
-
-
-
 **_References_** 
 
 https://techwhirl.com/writing-software-requirements-specifications/
