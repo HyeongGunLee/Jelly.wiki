@@ -5,7 +5,7 @@
 ## Why SRS?
   In order to fully understand one's project, it is very important that they come up with a SRS listing out their requirements, how are they going to meet it and how will they complete the project. It helps the team to save upon their time as they are able to comprehend how are going to go about this project. Doing this enables the team to find out about the limitations and risks early on.
 
-# Project Plan: Jelly (TBD)
+# Project Plan: Jelly
 ## 1. Introduction  
   The purpose of this document is to build an online website for personal. The goal of the personal website is to introduce someone's career experiences, skills, extracurricular activities and their talks related to its field effectively. There are 4 main components in this website includes About Me, Portfolio, Blogging(talks), Resume(contact me). The website will be built with vue.js, Django, and AWS services like EC2, RDS, Beanstalk, S3.. etc with docker, jenkins, terraform or serverless (infra as code). The detail of this service will be elaborated in the below sections. 
 
